@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - SweetCrust Bakery</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Custom background just for the about page */
+    body.about-page {
+      background: linear-gradient(to bottom right, purple, brown);
+    }
+
+    /* Make staff images uniform size with black background */
+    .staff-img {
+      width: 180px;      /* same width */
+      height: 180px;     /* same height */
+      object-fit: cover; /* crop nicely without stretching */
+      background-color: black; /* black background */
+      border-radius: 10px;     /* optional: rounded corners */
+      display: block;
+      margin: 0 auto 10px;     /* center image inside its div */
+    }
+
+    /* Keep team layout neat */
+    .menu-items {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .menu-item {
+      text-align: center;
+    }
+  </style>
+</head>
+<body class="about-page">
+  <header>
+    <img src="Assets/jj.png" alt="SweetCrust Bakery Logo">
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="menu-section">
+      <h2>About SweetCrust Bakery</h2>
+      <p>SweetCrust was founded to bring delicious baked goods and creative food photography to life. We believe in blending taste, design, and storytelling.</p>
+
+      <h3>Meet Our Team</h3>
+      <div class="menu-items">
+        <div class="menu-item">
+          <img src="../Assets/phumudzo.jpg" alt="Phumudzo Mukwevho" class="staff-img">
+          <p>Phumudzo Mukwevho<br>Photographer Lead</p>
+        </div>
+        <div class="menu-item">
+          <img src="../Assets/ndalamo.jpg" alt="Ndalamo Mufamadi" class="staff-img">
+          <p>Ndalamo Mufamadi<br>Co-founder</p>
+        </div>
+        <div class="menu-item">
+          <img src="../Assets/zwivhuya.jpg" alt="Zwivhuya Mudau" class="staff-img">
+          <p>Zwivhuya Mudau<br>Manager</p>
+        </div>
+        <div class="menu-item">
+          <img src="../Assets/vhulenda.jpg" alt="Vhulenda Mulaudzi" class="staff-img">
+          <p>Vhulenda Mulaudzi<br>Marketing Director</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 SweetCrust Bakery | Phone: +27 11 123 4567</p>
+  </footer>
+</body>
+</html>

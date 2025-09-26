@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SweetCrust Bakery — Menu</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      background: linear-gradient(to bottom right, purple, brown);
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .menu-section {
+      padding: 50px 20px;
+      text-align: center;
+      color: white;
+    }
+
+    .menu-section h2 {
+      font-size: 2em;
+      margin-bottom: 30px;
+    }
+
+    .menu-items {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .menu-item {
+      background-color: rgba(255, 255, 255, 0.2);
+      padding: 15px;
+      border-radius: 10px;
+      width: 200px;
+      color: white;
+      text-align: center;
+    }
+
+    .menu-item img {
+      width: 200px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .menu-item h3 {
+      margin: 10px 0 5px;
+    }
+
+    .menu-item p {
+      margin: 0;
+    }
+
+    .site-footer {
+      text-align: center;
+      padding: 15px;
+      background-color: rgba(0, 0, 0, 0.5);
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container">
+    <img src="Assets/jj.png" alt="SweetCrust Bakery Logo">
+    <nav class="nav-links">
+      <a href="index.html" >Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="contact.html">Contact</a
+    </nav> 
+    <!--Add a hamburger navigation  for small devices-->
+
+     <div class="hamburger">
+      <span></span>
+      <span></span>
+       <span></span>
+      </div>
+    
+  </header>
+
+  <main>
+    <section class="menu-section">
+      <h2>Our Delicious Menu</h2>
+      <div class="menu-items">
+        <div class="menu-item">
+          <img src="../Assets/depositphotos_1267785-stock-photo-fresh-bread.jpg" alt="Fresh Bread">
+          <h3>Fresh Bread</h3>
+          <p>R30.50</p>
+        </div>
+        <div class="menu-item">
+          <img src="../Assets/culinary_collective_croissants-Recipe-2400x1000-1.1692042266.jpg" alt="Butter Croissant">
+          <h3>Butter Croissant</h3>
+          <p>R25.00</p>
+        </div>
+        <div class="menu-item">
+          <img src="../Assets/IMG_2487_600x.webp" alt="Chocolate Cake">
+          <h3>Chocolate Cake</h3>
+          <p>R100.00</p>
+        </div>
+        <div class="menu-item">
+          <img src="../Assets/blueberry-muffin-recipe.jpg" alt="Blueberry Muffin">
+          <h3>Blueberry Muffin</h3>
+          <p>R20.00</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 SweetCrust Bakery | Phone: +27 11 123 4567</p>
+  </footer>
+</body>
+</html>

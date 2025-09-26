@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SweetCrust Bakery</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom right, purple, brown); /* changed */
+            color: #fff;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem;
+            background: rgba(75, 0, 130, 0.8); /* purple header */
+        }
+
+        header img {
+            border-radius: 8px;
+        }
+
+        .nav-links a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .hamburger span {
+            height: 3px;
+            width: 25px;
+            background: #fff;
+            margin: 4px 0;
+            border-radius: 3px;
+        }
+
+        .map iframe {
+            width: 100%;
+            border: 0;
+            border-radius: 8px;
+        }
+
+        .contact-form table {
+            color: #000; /* form text visible on white input background */
+            background: #fff;
+            padding: 1rem;
+            border-radius: 8px;
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 6px;
+            margin-top: 4px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+
+        footer {
+            background: rgba(0,0,0,0.5); /* darker overlay */
+            text-align: center;
+            padding: 1rem;
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        .socials a {
+            color: #fff;
+            margin: 0 8px;
+            font-size: 1.2rem;
+        }
+
+        @media (max-width: 768px) {
+            .hamburger {
+                display: flex;
+            }
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                background: rgba(75, 0, 130, 0.9); /* purple overlay */
+                position: absolute;
+                top: 70px;
+                right: 20px;
+                padding: 10px;
+                border-radius: 6px;
+            }
+            .nav-links.active {
+                display: flex;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="../Assets/sweetcrust_logo.png" alt="SweetCrust Logo" width="200" height="150">
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html" class="active">Contact Us</a>
+        </nav>
+        <!-- Hamburger for small devices -->
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <main>
+        <h1>Get In Touch with SweetCrust</h1>
+        <table>
+            <tr>
+                <td width="150">Telephone Number:</td>
+                <td width="200">+27 11 123 4567</td>
+            </tr>
+            <tr>
+                <td width="150">Physical Address:</td>
+                <td width="200">123 Main Street,<br/>Townsville,<br/>0700</td>
+            </tr>
+            <tr>
+                <td width="150">Email Address:</td>
+                <td width="200"><a href="mailto:info@sweetcrust.co.za">info@sweetcrust.co.za</a></td>
+            </tr>
+        </table>
+
+        <section class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d233432.14999518057!2d29.28629495788261!3d-23.91168856702947!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1ec6d8401183307b%3A0xa720ddd4b18e4df7!2sPolokwane!5e0!3m2!1sen!2sza!4v1758910682326!5m2!1sen!2sza"
+             width="600"
+              height="450"
+               style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                height="350"
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+        </section>
+
+        <section>
+            <h1>Enquiries</h1>
+            <form action="" method="post" class="contact-form">
+                <table>
+                    <tr>
+                        <td width="150">Name:</td>
+                        <td><input type="text" name="name" placeholder="Enter your name" required></td>
+                    </tr>
+                    <tr>
+                        <td width="150">Email:</td>
+                        <td><input type="email" name="email" placeholder="Enter your email" required></td>
+                    </tr>
+                    <tr>
+                        <td width="150">Message:</td>
+                        <td><textarea name="message" cols="25" rows="5" placeholder="Write your message..." required></textarea></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><input type="submit" value="Submit"></td>
+                    </tr>
+                </table>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 SweetCrust Bakery. All Rights Reserved.</p>
+        <div class="socials">
+            <a href="https://facebook.com/sweetcrust" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com/sweetcrust" target="_blank"><i class="fab fa-instagram"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
